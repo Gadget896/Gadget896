@@ -1,16 +1,15 @@
-## Hi there 👋
+# Yo, I'm Gadget896
 
-<!--
-**Gadget896/Gadget896** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data engineer · TypeScript & React
 
-Here are some ideas to get you started:
+Yo! I'm a data scientist who enjoys tennis. Working mostly in JavaScript & Node.js. Learning Italian. Building CLI tools. 🎲
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Go & PostgreSQL, Zig, Python, Go & Rust, TypeScript & React, Julia
+
+**Currently:** Learning C++ and C#; Exploring Python; Building a static site generator.
+
+**Quick intro:** Data engineer · TypeScript & React.
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
